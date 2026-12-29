@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shahed Fashion - Products Page">
+    <title>Shahed Fashion - Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h1>Shahed Fashion</h1>
+        <button class="hamburger" id="menuBtn" type="button" aria-label="Menu">&#9776;</button>
+        <nav aria-label="Main navigation">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="product.html">Product Detail</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="all-products">
+            <h2>All Products</h2>
+
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" type="button" data-category="all">All</button>
+                <button class="filter-btn" type="button" data-category="dresses">Dresses</button>
+                <button class="filter-btn" type="button" data-category="jackets">Jackets</button>
+                <button class="filter-btn" type="button" data-category="shoes">Shoes</button>
+            </div>
+
+            <!-- شبكة المنتجات -->
+            <div class="grid" id="productsGrid">
+
+                <article class="product-item" data-category="dresses">
+                    <figure>
+                        <img src="" alt="Floral Dress">
+                        <figcaption>Floral Dress</figcaption>
+                    </figure>
+                    <h3>Floral Dress</h3>
+                    <p>$45.00</p>
+                    <a href="product.html">View Detail</a>
+                </article>
+
+                <article class="product-item" data-category="jackets">
+                    <figure>
+                        <img src="" alt="Denim Jacket">
+                        <figcaption>Denim Jacket</figcaption>
+                    </figure>
+                    <h3>Denim Jacket</h3>
+                    <p>$60.00</p>
+                    <a href="product.html">View Detail</a>
+                </article>
+
+                <article class="product-item" data-category="shoes">
+                    <figure>
+                        <img src="" alt="White Sneakers">
+                        <figcaption>White Sneakers</figcaption>
+                    </figure>
+                    <h3>White Sneakers</h3>
+                    <p>$50.00</p>
+                    <a href="product.html">View Detail</a>
+                </article>
+
+                <article class="product-item" data-category="dresses">
+                    <figure>
+                        <img src="" alt="Summer Dress">
+                        <figcaption>Summer Dress</figcaption>
+                    </figure>
+                    <h3>Summer Dress</h3>
+                    <p>$55.00</p>
+                    <a href="product.html">View Detail</a>
+                </article>
+
+                <article class="product-item" data-category="jackets">
+                    <figure>
+                        <img src="" alt="Leather Jacket">
+                        <figcaption>Leather Jacket</figcaption>
+                    </figure>
+                    <h3>Leather Jacket</h3>
+                    <p>$80.00</p>
+                    <a href="product.html">View Detail</a>
+                </article>
+
+                <article class="product-item" data-category="shoes">
+                    <figure>
+                        <img src="" alt="Running Shoes">
+                        <figcaption>Running Shoes</figcaption>
+                    </figure>
+                    <h3>Running Shoes</h3>
+                    <p>$65.00</p>
+                    <a href="product.html">View Detail</a>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><small>&copy; 2026 Shahed Fashion - Shahed Fayez Abu Sahloul. All rights reserved.</small></p>
+        <address>
+            Contact me: <a href="mailto:s421097478@gmail.com">s421097478@gmail.com</a>
+        </address>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
